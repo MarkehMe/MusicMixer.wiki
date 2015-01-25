@@ -20,7 +20,7 @@ Try to keep the file size as low as possible. If these are put online, remember 
 # Folder Layout
 Firstly, think of a unique name for your pack. For example "Awesome Beats by Markeh" - this will be unique, and wont conflict with other packs. Now we need to create a unique folder and script name. We'll go with "awesomebeats_markeh" so now we have the pack name (Awesome Beats by Markeh), and a pack identifier (awesomebeats_markeh). 
 
-The pack identifier will be used for the pack's holder, and the packs main script.
+The pack identifier will be used for the pack's folder, and the packs main script.
 
 So you'll need to setup the folder for the pack, a folder inside the pack for the sounds, and a file inside the pack for the script. 
 
